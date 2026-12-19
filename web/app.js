@@ -368,9 +368,9 @@
   async function loadStatus() {
     try {
       const status = await api("/api/status");
-      $("metric-rvc").textContent = status.rvc_connected ? "Connected" : "Not connected";
+      $("metric-rvc").textContent = status.rvc_connected ? "Bridge reachable" : "Not connected";
       $("metric-models").textContent = status.model_files + " local model file(s) detected";
-      $("model-state-text").textContent = status.rvc_connected ? "BRIDGE ONLINE" : "BRIDGE OFFLINE";
+      $("model-state-text").textContent = status.rvc_connected ? "HEALTH CHECK OK" : "BRIDGE OFFLINE";
       $("settings-backend").textContent = status.rvc_backend_url || "Not configured";
       if (status.rvc_backend_url) $("backend-url").value = status.rvc_backend_url;
     } catch (_) {
