@@ -60,11 +60,7 @@ def local_backend_health(base_url: str) -> dict:
     parsed = urllib.parse.urlparse(base_url.strip())
     if parsed.scheme not in {"http", "https"} or not parsed.hostname:
         return {"ok": False, "message": "Enter a valid local HTTP/HTTPS backend URL."}
-    try:
-        ip = socket.gethostbyname(parsed.hostname)
-    except OSError:
-        return {"ok": False, "message": "The backend host could not be resolved."}
-    if ip not in {"127.0.0.1", "::1"}:
+    if parsed.hostname.lower() not in {"localhost", "127.0.0.1", "::1"}:
         return {"ok": False, "message": "For safety, the RVC bridge must run on this computer (localhost)."}
     url = base_url.rstrip("/") + "/health"
     try:
