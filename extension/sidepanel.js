@@ -35,7 +35,11 @@ function safeProfile(voice) {
     warmth: Number.isFinite(Number(profile.warmth)) ? Number(profile.warmth) : 50,
     presence: Number.isFinite(Number(profile.presence)) ? Number(profile.presence) : 50,
     air: Number.isFinite(Number(profile.air)) ? Number(profile.air) : 50,
-    drive: Number.isFinite(Number(profile.drive)) ? Number(profile.drive) : 0
+    drive: Number.isFinite(Number(profile.drive)) ? Number(profile.drive) : 0,
+    gate: Number.isFinite(Number(profile.gate)) ? Number(profile.gate) : 32,
+    deEss: Number.isFinite(Number(profile.deEss)) ? Number(profile.deEss) : 35,
+    room: Number.isFinite(Number(profile.room)) ? Number(profile.room) : 6,
+    compression: Number.isFinite(Number(profile.compression)) ? Number(profile.compression) : 45
   };
 }
 
@@ -133,12 +137,46 @@ function makeCurve(amount) {
 }
 
 function updateAudio(key, value) {
-  if (!audioNodes) return;
+  if (!audioNodes || !audioContext) return;
   const amount = Math.max(0, Math.min(100, Number(value) || 0));
-  if (key === "warmth") audioNodes.low.gain.setTargetAtTime((amount - 50) * 0.16, audioContext.currentTime, 0.015);
-  if (key === "presence") audioNodes.mid.gain.setTargetAtTime((amount - 50) * 0.14, audioContext.currentTime, 0.015);
-  if (key === "air") audioNodes.high.gain.setTargetAtTime((amount - 50) * 0.13, audioContext.currentTime, 0.015);
+  const now = audioContext.currentTime;
+  if (key === "warmth") audioNodes.low.gain.setTargetAtTime((amount - 50) * 0.16, now, 0.015);
+  if (key === "presence") audioNodes.mid.gain.setTargetAtTime((amount - 50) * 0.14, now, 0.015);
+  if (key === "air") audioNodes.high.gain.setTargetAtTime((amount - 50) * 0.13, now, 0.015);
   if (key === "drive") audioNodes.shaper.curve = makeCurve(amount);
+}
+
+function createRoomImpulse(context, seconds = 0.48, decay = 7.5) {
+  const length = Math.max(1, Math.floor(context.sampleRate * seconds));
+  const impulse = context.createBuffer(2, length, context.sampleRate);
+  for (let channel = 0; channel < impulse.numberOfChannels; channel += 1) {
+    const data = impulse.getChannelData(channel);
+    for (let i = 0; i < length; i += 1) {
+      const time = i / context.sampleRate;
+      data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / length, 2) * Math.exp(-time * decay);
+    }
+  }
+  return impulse;
+}
+
+function setWorkletParameter(name, value, now) {
+  const parameter = audioNodes && audioNodes.voiceProcessor && audioNodes.voiceProcessor.parameters.get(name);
+  if (parameter) parameter.setTargetAtTime(value, now, 0.04);
+}
+
+function applyAdvancedProfile(profile) {
+  if (!audioNodes || !audioContext) return;
+  const now = audioContext.currentTime;
+  const gate = Math.max(0, Math.min(100, profile.gate));
+  const deEss = Math.max(0, Math.min(100, profile.deEss));
+  const room = Math.max(0, Math.min(35, profile.room));
+  const compression = Math.max(0, Math.min(100, profile.compression));
+  setWorkletParameter("gateThreshold", -61 + gate * 0.12, now);
+  setWorkletParameter("gateAmount", gate / 100, now);
+  setWorkletParameter("deEssAmount", deEss / 100, now);
+  audioNodes.compressor.threshold.setTargetAtTime(-17 - compression * 0.11, now, 0.04);
+  audioNodes.compressor.ratio.setTargetAtTime(2 + compression * 0.045, now, 0.04);
+  audioNodes.wetGain.gain.setTargetAtTime(room * 0.0018, now, 0.08);
 }
 
 function selectVoice(voice, openStudio) {
@@ -156,6 +194,7 @@ function selectVoice(voice, openStudio) {
     if (output) output.textContent = String(profile[key]);
     updateAudio(key, profile[key]);
   });
+  applyAdvancedProfile(profile);
   if (openStudio) showTab("studio");
 }
 
@@ -220,13 +259,38 @@ async function startMic() {
     await audioContext.resume();
 
     const source = audioContext.createMediaStreamSource(stream);
+    let voiceProcessor = null;
+    try {
+      if (audioContext.audioWorklet) {
+        await audioContext.audioWorklet.addModule(chrome.runtime.getURL("voice-processor.js"));
+        voiceProcessor = new AudioWorkletNode(audioContext, "voxel-voice-processor", {
+          numberOfInputs: 1,
+          numberOfOutputs: 1,
+          outputChannelCount: [1],
+          channelCount: 1,
+          channelCountMode: "explicit"
+        });
+      }
+    } catch (workletError) {
+      console.warn("Speech cleanup worklet unavailable; using the compatible DSP fallback:", workletError);
+    }
+
+    const highpass = audioContext.createBiquadFilter();
     const low = audioContext.createBiquadFilter();
     const mid = audioContext.createBiquadFilter();
     const high = audioContext.createBiquadFilter();
     const shaper = audioContext.createWaveShaper();
+    const compressor = audioContext.createDynamicsCompressor();
+    const convolver = audioContext.createConvolver();
+    const dryGain = audioContext.createGain();
+    const wetGain = audioContext.createGain();
+    const limiter = audioContext.createDynamicsCompressor();
     const gain = audioContext.createGain();
     const analyser = audioContext.createAnalyser();
 
+    highpass.type = "highpass";
+    highpass.frequency.value = 72;
+    highpass.Q.value = 0.707;
     low.type = "lowshelf";
     low.frequency.value = 160;
     mid.type = "peaking";
@@ -234,28 +298,58 @@ async function startMic() {
     mid.Q.value = 0.8;
     high.type = "highshelf";
     high.frequency.value = 8000;
-    shaper.oversample = "2x";
-    gain.gain.value = 0.7;
+    shaper.oversample = "4x";
+    compressor.threshold.value = -22;
+    compressor.knee.value = 18;
+    compressor.ratio.value = 3.8;
+    compressor.attack.value = 0.006;
+    compressor.release.value = 0.16;
+    convolver.buffer = createRoomImpulse(audioContext);
+    convolver.normalize = true;
+    dryGain.gain.value = 1;
+    wetGain.gain.value = 0.01;
+    limiter.threshold.value = -3;
+    limiter.knee.value = 2;
+    limiter.ratio.value = 12;
+    limiter.attack.value = 0.002;
+    limiter.release.value = 0.09;
+    gain.gain.value = 0.78;
     analyser.fftSize = 1024;
     analyser.smoothingTimeConstant = 0.8;
 
-    source.connect(low);
+    if (voiceProcessor) {
+      source.connect(voiceProcessor);
+      voiceProcessor.connect(highpass);
+    } else {
+      source.connect(highpass);
+    }
+    highpass.connect(low);
     low.connect(mid);
     mid.connect(high);
     high.connect(shaper);
-    shaper.connect(gain);
+    shaper.connect(compressor);
+    compressor.connect(dryGain);
+    dryGain.connect(limiter);
+    compressor.connect(convolver);
+    convolver.connect(wetGain);
+    wetGain.connect(limiter);
+    limiter.connect(gain);
     gain.connect(analyser);
 
-    audioNodes = { source, low, mid, high, shaper, gain, analyser };
-
+    audioNodes = {
+      source, voiceProcessor, highpass, low, mid, high, shaper,
+      compressor, convolver, dryGain, wetGain, limiter, gain, analyser
+    };
     if (selected) {
       const profile = safeProfile(selected);
       CONTROL_NAMES.forEach((key) => updateAudio(key, profile[key]));
+      applyAdvancedProfile(profile);
     }
-
     if (startButton) startButton.textContent = "■ Stop microphone";
     if ($("monitor")) $("monitor").disabled = false;
-    setStatus("Microphone active · processed locally in this tab");
+    setStatus(voiceProcessor
+      ? "Microphone active · gate, de-esser, EQ and dynamics active"
+      : "Microphone active · DSP running (speech-cleanup module unavailable)");
     drawScope();
   } catch (error) {
     console.error("Microphone start failed:", error);
