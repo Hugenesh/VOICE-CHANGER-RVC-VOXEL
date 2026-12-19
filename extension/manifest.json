@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "VOXEL Voice Studio",
-  "version": "0.2.0",
-  "description": "A local-first voice style studio with a searchable 250+ preset library.",
+  "version": "0.3.0",
+  "description": "Local-first microphone processing with 260 customizable DSP style profiles.",
   "permissions": [
     "sidePanel",
     "storage"
