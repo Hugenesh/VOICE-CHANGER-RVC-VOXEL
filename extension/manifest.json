@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "VOXEL Voice Studio",
+  "version": "0.2.0",
+  "description": "A local-first voice style studio with a searchable 250+ preset library.",
+  "permissions": ["sidePanel", "storage"],
+  "host_permissions": [],
+  "action": { "default_title": "Open VOXEL Voice Studio" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "background": { "service_worker": "service-worker.js" }
+}
