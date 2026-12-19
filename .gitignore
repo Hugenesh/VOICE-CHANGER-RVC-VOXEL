@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+config/settings.json
+models/*
+!models/.gitkeep
+.DS_Store
+Thumbs.db
