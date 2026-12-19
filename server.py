@@ -116,14 +116,19 @@ class StudioHandler(BaseHTTPRequestHandler):
         if route == "/api/status":
             settings = read_json(SETTINGS_FILE, {})
             inventory = model_inventory()
+            backend_url = settings.get("rvc_backend_url", "")
+            bridge = local_backend_health(backend_url) if backend_url else {
+                "ok": False, "message": "No local RVC backend configured."
+            }
             return self.send_json({
                 "ok": True,
                 "audio_mode": "browser-local-dsp",
-                "rvc_connected": False,
-                "rvc_backend_url": settings.get("rvc_backend_url", ""),
+                "rvc_connected": bool(bridge.get("ok")),
+                "rvc_backend_url": backend_url,
+                "rvc_status": bridge.get("message", "Health endpoint reachable." if bridge.get("ok") else "Offline"),
                 "model_files": len(inventory),
                 "models": inventory,
-                "note": "Live browser effects are available. Neural RVC conversion requires a compatible local RVC backend.",
+                "note": "A successful health check confirms reachability only, not model loading or inference compatibility.",
             })
         if route == "/api/voices":
             return self.send_json({"voices": read_json(DATA_ROOT / "voices.json", [])})
