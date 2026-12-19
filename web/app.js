@@ -397,6 +397,9 @@
       const settings = await api("/api/settings");
       $("backend-url").value = settings.rvc_backend_url || "";
       $("monitor-default").checked = !!settings.monitor_enabled;
+      state.monitor = !!settings.monitor_enabled;
+      $("monitor-toggle").setAttribute("aria-pressed", state.monitor ? "true" : "false");
+      $("monitor-state").textContent = state.monitor ? "ON" : "OFF";
       $("settings-backend").textContent = settings.rvc_backend_url || "Not configured";
     } catch (_) {}
   }
@@ -456,6 +459,11 @@
     $("output-device").addEventListener("change", changeOutput);
     $("monitor-default").addEventListener("change", async (event) => {
       await api("/api/settings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ monitor_enabled: event.target.checked }) });
+      if (!state.stream) {
+        state.monitor = event.target.checked;
+        $("monitor-toggle").setAttribute("aria-pressed", state.monitor ? "true" : "false");
+        $("monitor-state").textContent = state.monitor ? "ON" : "OFF";
+      }
       toast("Settings saved");
     });
     $("clear-preferences").addEventListener("click", () => {
