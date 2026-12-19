@@ -68,6 +68,14 @@ The app binds to `127.0.0.1` only. It is not exposed to your network.
 - `POST /api/settings` — save known settings
 - `POST /api/bridge/check` — check a localhost backend's `/health` endpoint
 
+## Tests
+
+Run the basic server and safety checks with:
+
+\`\`\`bash
+python -m unittest discover -s tests -v
+\`\`\`
+
 ## Project status
 
 This is the initial studio foundation. Neural RVC inference and direct system-wide virtual microphone output are not yet implemented. Those require an explicitly selected RVC runtime and an audio-routing backend; the UI does not claim those features are active.
