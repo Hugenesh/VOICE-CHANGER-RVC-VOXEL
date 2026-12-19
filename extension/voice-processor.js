@@ -21,8 +21,8 @@ class VOXELVoiceProcessor extends AudioWorkletProcessor {
     const deEssAmount = parameters.deEssAmount[0];
     const frequency = parameters.deEssFrequency[0];
     const lowPassAlpha = 1 - Math.exp((-2 * Math.PI * frequency) / sampleRate);
-    const gateAttack = 1 - Math.exp(-1 / (sampleRate * 0.018));
-    const gateRelease = 1 - Math.exp(-1 / (sampleRate * 0.045));
+    const gateOpen = 1 - Math.exp(-1 / (sampleRate * 0.006));
+    const gateClose = 1 - Math.exp(-1 / (sampleRate * 0.085));
     const detectorAttack = 1 - Math.exp(-1 / (sampleRate * 0.006));
     const detectorRelease = 1 - Math.exp(-1 / (sampleRate * 0.085));
     const essAttack = 1 - Math.exp(-1 / (sampleRate * 0.003));
@@ -44,7 +44,7 @@ class VOXELVoiceProcessor extends AudioWorkletProcessor {
         const belowThreshold = Math.max(0, thresholdDb - levelDb);
         const attenuationDb = -Math.min(32, belowThreshold * (0.55 + gateAmount * 0.45));
         const gateTarget = Math.pow(10, attenuationDb / 20);
-        const gateCoefficient = gateTarget < state.gateGain ? gateAttack : gateRelease;
+        const gateCoefficient = gateTarget > state.gateGain ? gateOpen : gateClose;
         state.gateGain += (gateTarget - state.gateGain) * gateCoefficient;
         state.low += lowPassAlpha * (sample - state.low);
         const highBand = sample - state.low;
