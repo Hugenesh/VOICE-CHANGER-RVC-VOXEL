@@ -68,6 +68,27 @@ The app binds to `127.0.0.1` only. It is not exposed to your network.
 - `POST /api/settings` — save known settings
 - `POST /api/bridge/check` — check a localhost backend's `/health` endpoint
 
+## Chrome extension (new)
+
+A Manifest V3 side-panel build is available in `extension/`. It opens as a full-height studio workspace rather than a small toolbar popup.
+
+### Install in Chrome or Edge
+
+1. Download the repository ZIP from GitHub and extract it.
+2. Open `chrome://extensions` (or `edge://extensions`).
+3. Enable **Developer mode**.
+4. Choose **Load unpacked** and select the repository's `extension` folder.
+5. Click the VOXEL toolbar icon to open the side panel.
+6. Allow microphone access when prompted. Use **Monitor** only when you are ready to hear the processed signal.
+
+### Expanded style library
+
+The extension includes 260 searchable style recipes across streamer, narrator, professional, natural, and creative categories. Search, filter, favourite, and apply styles from the side panel. The recipes vary EQ and saturation settings; they are not 260 trained AI models.
+
+### Current extension capability boundary
+
+The extension currently provides local microphone capture, browser DSP preview, a waveform scope, style selection, and favourites. It does **not** yet replace a website's microphone, expose a system-wide virtual microphone, or perform neural RVC inference. Those require a separately integrated conversion runtime and audio-routing layer. Do not describe a DSP recipe as a cloned or neural voice.
+
 ## Tests
 
 Run the basic server and safety checks with:
