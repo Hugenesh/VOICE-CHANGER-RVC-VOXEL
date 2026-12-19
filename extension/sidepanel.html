@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0d12"><title>VOXEL Voice Studio</title><link rel="stylesheet" href="sidepanel.css"></head>
+<body>
+<div class="app">
+  <aside class="rail"><div class="brand"><b>V</b><span>VOXEL<small>VOICE STUDIO</small></span></div><nav>
+    <button class="nav active" data-tab="studio">◈ <span>Studio</span></button><button class="nav" data-tab="library">▦ <span>Voice library</span><i id="nav-count">250+</i></button><button class="nav" data-tab="saved">☆ <span>Favourites</span></button>
+  </nav><div class="rail-foot"><span class="dot"></span> LOCAL SESSION</div></aside>
+  <main>
+    <header><div><small class="eyebrow">VOXEL / <span id="crumb">STUDIO</span></small><h1 id="page-title">Voice Studio<span>.</span></h1></div><div class="header-state"><i class="dot"></i> ON DEVICE</div></header>
+    <section id="studio" class="page active">
+      <div class="hero"><div><div class="eyebrow">LIVE VOICE WORKSPACE</div><h2>Shape your<br><em>own sound.</em></h2><p>Choose a style, start your mic and preview a locally processed signal.</p><div class="actions"><button id="start" class="primary">▶ Start microphone</button><button id="monitor" class="secondary" disabled>Monitor: OFF</button></div><small id="mic-status">Microphone stopped · nothing is being captured</small></div><div class="orb"><div class="orb-core">V</div><canvas id="scope" width="480" height="190"></canvas><span>LIVE INPUT SCOPE</span></div></div>
+      <div class="section-head"><div><small class="eyebrow">CURRENT PRESET</small><h2 id="selected-name">Studio Neutral</h2><p id="selected-desc">Balanced, clean speech.</p></div><button class="ghost" data-go="library">Browse library →</button></div>
+      <div class="controls"><label>Warmth <output id="warmth-v">50</output><input id="warmth" type="range" min="0" max="100" value="50"></label><label>Presence <output id="presence-v">50</output><input id="presence" type="range" min="0" max="100" value="50"></label><label>Air <output id="air-v">45</output><input id="air" type="range" min="0" max="100" value="45"></label><label>Drive <output id="drive-v">8</output><input id="drive" type="range" min="0" max="100" value="8"></label></div>
+      <div class="section-head"><div><small class="eyebrow">QUICK PICKS</small><h2>Explore sounds</h2></div><button class="ghost" data-go="library">All styles →</button></div><div id="quick-grid" class="voice-grid"></div>
+      <p class="disclaimer">These are real-time DSP style presets, not trained neural voice models or replicas of named people. Neural RVC conversion and system-wide virtual microphone routing require a separate compatible local engine.</p>
+    </section>
+    <section id="library" class="page"><div class="library-top"><div><small class="eyebrow">250+ SOUND PROFILES</small><h2>Find your voice.</h2><p>Search by mood, use case, or vocal character.</p></div></div><input id="search" class="search" type="search" placeholder="⌕  Search 250+ styles…"><div id="filters" class="filters"></div><div id="library-grid" class="voice-grid"></div></section>
+    <section id="saved" class="page"><small class="eyebrow">YOUR COLLECTION</small><h2>Favourites</h2><p>Styles you have saved for quick access.</p><div id="saved-grid" class="voice-grid"></div></section>
+    <footer>VOXEL 0.2 · LOCAL-FIRST AUDIO · <span id="voice-total">250</span> STYLE RECIPES</footer>
+  </main>
+</div><audio id="monitor-audio" autoplay></audio><script src="sidepanel.js"></script></body></html>
