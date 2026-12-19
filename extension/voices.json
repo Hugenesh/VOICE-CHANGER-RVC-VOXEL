@@ -1,0 +1,4687 @@
+{
+  "version": 1,
+  "count": 260,
+  "note": "Style recipes for local DSP preview. These are not trained neural voice models.",
+  "voices": [
+    {
+      "id": "creator-natural-0-0",
+      "name": "Creator Natural",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Natural",
+      "tags": [
+        "creator",
+        "natural",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 35,
+        "presence": 38,
+        "air": 32,
+        "drive": 5
+      }
+    },
+    {
+      "id": "creator-warm-0-1",
+      "name": "Creator Warm",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Warm",
+      "tags": [
+        "creator",
+        "warm",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 53,
+        "presence": 33,
+        "air": 24,
+        "drive": 18
+      }
+    },
+    {
+      "id": "creator-bright-0-2",
+      "name": "Creator Bright",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Bright",
+      "tags": [
+        "creator",
+        "bright",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 27,
+        "presence": 53,
+        "air": 50,
+        "drive": 11
+      }
+    },
+    {
+      "id": "creator-dark-0-3",
+      "name": "Creator Dark",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Dark",
+      "tags": [
+        "creator",
+        "dark",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 55,
+        "presence": 26,
+        "air": 12,
+        "drive": 29
+      }
+    },
+    {
+      "id": "creator-airy-0-4",
+      "name": "Creator Airy",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Airy",
+      "tags": [
+        "creator",
+        "airy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 23,
+        "presence": 42,
+        "air": 56,
+        "drive": 15
+      }
+    },
+    {
+      "id": "creator-punchy-0-5",
+      "name": "Creator Punchy",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Punchy",
+      "tags": [
+        "creator",
+        "punchy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 38,
+        "presence": 56,
+        "air": 37,
+        "drive": 23
+      }
+    },
+    {
+      "id": "creator-soft-0-6",
+      "name": "Creator Soft",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Soft",
+      "tags": [
+        "creator",
+        "soft",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 43,
+        "presence": 23,
+        "air": 27,
+        "drive": 20
+      }
+    },
+    {
+      "id": "creator-rich-0-7",
+      "name": "Creator Rich",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Rich",
+      "tags": [
+        "creator",
+        "rich",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 57,
+        "presence": 43,
+        "air": 30,
+        "drive": 23
+      }
+    },
+    {
+      "id": "creator-crisp-0-8",
+      "name": "Creator Crisp",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Crisp",
+      "tags": [
+        "creator",
+        "crisp",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 31,
+        "presence": 58,
+        "air": 45,
+        "drive": 11
+      }
+    },
+    {
+      "id": "creator-vintage-0-9",
+      "name": "Creator Vintage",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Vintage",
+      "tags": [
+        "creator",
+        "vintage",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 43,
+        "presence": 40,
+        "air": 12,
+        "drive": 41
+      }
+    },
+    {
+      "id": "creator-intimate-0-10",
+      "name": "Creator Intimate",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Intimate",
+      "tags": [
+        "creator",
+        "intimate",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 40,
+        "presence": 20,
+        "air": 38,
+        "drive": 13
+      }
+    },
+    {
+      "id": "creator-bold-0-11",
+      "name": "Creator Bold",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Bold",
+      "tags": [
+        "creator",
+        "bold",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 47,
+        "presence": 58,
+        "air": 36,
+        "drive": 25
+      }
+    },
+    {
+      "id": "creator-smooth-0-12",
+      "name": "Creator Smooth",
+      "category": "Streamer",
+      "description": "Punchy creator delivery",
+      "variant": "Smooth",
+      "tags": [
+        "creator",
+        "smooth",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 34,
+        "air": 36,
+        "drive": 18
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-natural-1-0",
+      "name": "MrBeast-inspired Energy Natural",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Natural",
+      "tags": [
+        "mrbeast-inspired energy",
+        "natural",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 44,
+        "presence": 51,
+        "air": 37,
+        "drive": 12
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-warm-1-1",
+      "name": "MrBeast-inspired Energy Warm",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Warm",
+      "tags": [
+        "mrbeast-inspired energy",
+        "warm",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 46,
+        "air": 29,
+        "drive": 8
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-bright-1-2",
+      "name": "MrBeast-inspired Energy Bright",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Bright",
+      "tags": [
+        "mrbeast-inspired energy",
+        "bright",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 36,
+        "presence": 66,
+        "air": 55,
+        "drive": 18
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-dark-1-3",
+      "name": "MrBeast-inspired Energy Dark",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Dark",
+      "tags": [
+        "mrbeast-inspired energy",
+        "dark",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 64,
+        "presence": 39,
+        "air": 17,
+        "drive": 19
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-airy-1-4",
+      "name": "MrBeast-inspired Energy Airy",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Airy",
+      "tags": [
+        "mrbeast-inspired energy",
+        "airy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 32,
+        "presence": 55,
+        "air": 61,
+        "drive": 5
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-punchy-1-5",
+      "name": "MrBeast-inspired Energy Punchy",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Punchy",
+      "tags": [
+        "mrbeast-inspired energy",
+        "punchy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 47,
+        "presence": 69,
+        "air": 42,
+        "drive": 30
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-soft-1-6",
+      "name": "MrBeast-inspired Energy Soft",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Soft",
+      "tags": [
+        "mrbeast-inspired energy",
+        "soft",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 52,
+        "presence": 36,
+        "air": 32,
+        "drive": 10
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-rich-1-7",
+      "name": "MrBeast-inspired Energy Rich",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Rich",
+      "tags": [
+        "mrbeast-inspired energy",
+        "rich",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 66,
+        "presence": 56,
+        "air": 35,
+        "drive": 30
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-crisp-1-8",
+      "name": "MrBeast-inspired Energy Crisp",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Crisp",
+      "tags": [
+        "mrbeast-inspired energy",
+        "crisp",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 40,
+        "presence": 71,
+        "air": 50,
+        "drive": 18
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-vintage-1-9",
+      "name": "MrBeast-inspired Energy Vintage",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Vintage",
+      "tags": [
+        "mrbeast-inspired energy",
+        "vintage",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 52,
+        "presence": 53,
+        "air": 17,
+        "drive": 31
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-intimate-1-10",
+      "name": "MrBeast-inspired Energy Intimate",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Intimate",
+      "tags": [
+        "mrbeast-inspired energy",
+        "intimate",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 33,
+        "air": 43,
+        "drive": 20
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-bold-1-11",
+      "name": "MrBeast-inspired Energy Bold",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Bold",
+      "tags": [
+        "mrbeast-inspired energy",
+        "bold",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 56,
+        "presence": 71,
+        "air": 41,
+        "drive": 32
+      }
+    },
+    {
+      "id": "mrbeast-inspired-energy-smooth-1-12",
+      "name": "MrBeast-inspired Energy Smooth",
+      "category": "Streamer",
+      "description": "Fast, bright, high-impact creator energy; not a voice replica",
+      "variant": "Smooth",
+      "tags": [
+        "mrbeast-inspired energy",
+        "smooth",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 47,
+        "air": 41,
+        "drive": 8
+      }
+    },
+    {
+      "id": "podcast-host-natural-2-0",
+      "name": "Podcast Host Natural",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Natural",
+      "tags": [
+        "podcast host",
+        "natural",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 53,
+        "presence": 39,
+        "air": 42,
+        "drive": 19
+      }
+    },
+    {
+      "id": "podcast-host-warm-2-1",
+      "name": "Podcast Host Warm",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Warm",
+      "tags": [
+        "podcast host",
+        "warm",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 71,
+        "presence": 34,
+        "air": 34,
+        "drive": 15
+      }
+    },
+    {
+      "id": "podcast-host-bright-2-2",
+      "name": "Podcast Host Bright",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Bright",
+      "tags": [
+        "podcast host",
+        "bright",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 45,
+        "presence": 54,
+        "air": 60,
+        "drive": 8
+      }
+    },
+    {
+      "id": "podcast-host-dark-2-3",
+      "name": "Podcast Host Dark",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Dark",
+      "tags": [
+        "podcast host",
+        "dark",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 73,
+        "presence": 27,
+        "air": 22,
+        "drive": 26
+      }
+    },
+    {
+      "id": "podcast-host-airy-2-4",
+      "name": "Podcast Host Airy",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Airy",
+      "tags": [
+        "podcast host",
+        "airy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 41,
+        "presence": 43,
+        "air": 66,
+        "drive": 12
+      }
+    },
+    {
+      "id": "podcast-host-punchy-2-5",
+      "name": "Podcast Host Punchy",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Punchy",
+      "tags": [
+        "podcast host",
+        "punchy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 56,
+        "presence": 57,
+        "air": 47,
+        "drive": 20
+      }
+    },
+    {
+      "id": "podcast-host-soft-2-6",
+      "name": "Podcast Host Soft",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Soft",
+      "tags": [
+        "podcast host",
+        "soft",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 61,
+        "presence": 24,
+        "air": 37,
+        "drive": 17
+      }
+    },
+    {
+      "id": "podcast-host-rich-2-7",
+      "name": "Podcast Host Rich",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Rich",
+      "tags": [
+        "podcast host",
+        "rich",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 75,
+        "presence": 44,
+        "air": 40,
+        "drive": 20
+      }
+    },
+    {
+      "id": "podcast-host-crisp-2-8",
+      "name": "Podcast Host Crisp",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Crisp",
+      "tags": [
+        "podcast host",
+        "crisp",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 59,
+        "air": 55,
+        "drive": 8
+      }
+    },
+    {
+      "id": "podcast-host-vintage-2-9",
+      "name": "Podcast Host Vintage",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Vintage",
+      "tags": [
+        "podcast host",
+        "vintage",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 61,
+        "presence": 41,
+        "air": 22,
+        "drive": 38
+      }
+    },
+    {
+      "id": "podcast-host-intimate-2-10",
+      "name": "Podcast Host Intimate",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Intimate",
+      "tags": [
+        "podcast host",
+        "intimate",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 21,
+        "air": 48,
+        "drive": 10
+      }
+    },
+    {
+      "id": "podcast-host-bold-2-11",
+      "name": "Podcast Host Bold",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Bold",
+      "tags": [
+        "podcast host",
+        "bold",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 65,
+        "presence": 59,
+        "air": 46,
+        "drive": 39
+      }
+    },
+    {
+      "id": "podcast-host-smooth-2-12",
+      "name": "Podcast Host Smooth",
+      "category": "Professional",
+      "description": "Clear, intimate spoken-word tone",
+      "variant": "Smooth",
+      "tags": [
+        "podcast host",
+        "smooth",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 35,
+        "air": 46,
+        "drive": 15
+      }
+    },
+    {
+      "id": "deep-narrator-natural-3-0",
+      "name": "Deep Narrator Natural",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Natural",
+      "tags": [
+        "deep narrator",
+        "natural",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 52,
+        "air": 47,
+        "drive": 9
+      }
+    },
+    {
+      "id": "deep-narrator-warm-3-1",
+      "name": "Deep Narrator Warm",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Warm",
+      "tags": [
+        "deep narrator",
+        "warm",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 80,
+        "presence": 47,
+        "air": 39,
+        "drive": 22
+      }
+    },
+    {
+      "id": "deep-narrator-bright-3-2",
+      "name": "Deep Narrator Bright",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Bright",
+      "tags": [
+        "deep narrator",
+        "bright",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 67,
+        "air": 65,
+        "drive": 15
+      }
+    },
+    {
+      "id": "deep-narrator-dark-3-3",
+      "name": "Deep Narrator Dark",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Dark",
+      "tags": [
+        "deep narrator",
+        "dark",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 82,
+        "presence": 40,
+        "air": 27,
+        "drive": 16
+      }
+    },
+    {
+      "id": "deep-narrator-airy-3-4",
+      "name": "Deep Narrator Airy",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Airy",
+      "tags": [
+        "deep narrator",
+        "airy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 56,
+        "air": 71,
+        "drive": 19
+      }
+    },
+    {
+      "id": "deep-narrator-punchy-3-5",
+      "name": "Deep Narrator Punchy",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Punchy",
+      "tags": [
+        "deep narrator",
+        "punchy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 65,
+        "presence": 70,
+        "air": 52,
+        "drive": 27
+      }
+    },
+    {
+      "id": "deep-narrator-soft-3-6",
+      "name": "Deep Narrator Soft",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Soft",
+      "tags": [
+        "deep narrator",
+        "soft",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 70,
+        "presence": 37,
+        "air": 42,
+        "drive": 7
+      }
+    },
+    {
+      "id": "deep-narrator-rich-3-7",
+      "name": "Deep Narrator Rich",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Rich",
+      "tags": [
+        "deep narrator",
+        "rich",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 84,
+        "presence": 57,
+        "air": 45,
+        "drive": 27
+      }
+    },
+    {
+      "id": "deep-narrator-crisp-3-8",
+      "name": "Deep Narrator Crisp",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Crisp",
+      "tags": [
+        "deep narrator",
+        "crisp",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 72,
+        "air": 60,
+        "drive": 15
+      }
+    },
+    {
+      "id": "deep-narrator-vintage-3-9",
+      "name": "Deep Narrator Vintage",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Vintage",
+      "tags": [
+        "deep narrator",
+        "vintage",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 70,
+        "presence": 54,
+        "air": 27,
+        "drive": 28
+      }
+    },
+    {
+      "id": "deep-narrator-intimate-3-10",
+      "name": "Deep Narrator Intimate",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Intimate",
+      "tags": [
+        "deep narrator",
+        "intimate",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 34,
+        "air": 53,
+        "drive": 17
+      }
+    },
+    {
+      "id": "deep-narrator-bold-3-11",
+      "name": "Deep Narrator Bold",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Bold",
+      "tags": [
+        "deep narrator",
+        "bold",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 74,
+        "presence": 72,
+        "air": 51,
+        "drive": 29
+      }
+    },
+    {
+      "id": "deep-narrator-smooth-3-12",
+      "name": "Deep Narrator Smooth",
+      "category": "Narrator",
+      "description": "Weighty, warm cinematic narration",
+      "variant": "Smooth",
+      "tags": [
+        "deep narrator",
+        "smooth",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 76,
+        "presence": 48,
+        "air": 51,
+        "drive": 5
+      }
+    },
+    {
+      "id": "calm-analyst-natural-4-0",
+      "name": "Calm Analyst Natural",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Natural",
+      "tags": [
+        "calm analyst",
+        "natural",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 40,
+        "presence": 40,
+        "air": 52,
+        "drive": 16
+      }
+    },
+    {
+      "id": "calm-analyst-warm-4-1",
+      "name": "Calm Analyst Warm",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Warm",
+      "tags": [
+        "calm analyst",
+        "warm",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 35,
+        "air": 44,
+        "drive": 12
+      }
+    },
+    {
+      "id": "calm-analyst-bright-4-2",
+      "name": "Calm Analyst Bright",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Bright",
+      "tags": [
+        "calm analyst",
+        "bright",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 32,
+        "presence": 55,
+        "air": 70,
+        "drive": 22
+      }
+    },
+    {
+      "id": "calm-analyst-dark-4-3",
+      "name": "Calm Analyst Dark",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Dark",
+      "tags": [
+        "calm analyst",
+        "dark",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 60,
+        "presence": 28,
+        "air": 32,
+        "drive": 23
+      }
+    },
+    {
+      "id": "calm-analyst-airy-4-4",
+      "name": "Calm Analyst Airy",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Airy",
+      "tags": [
+        "calm analyst",
+        "airy",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 28,
+        "presence": 44,
+        "air": 76,
+        "drive": 9
+      }
+    },
+    {
+      "id": "calm-analyst-punchy-4-5",
+      "name": "Calm Analyst Punchy",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Punchy",
+      "tags": [
+        "calm analyst",
+        "punchy",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 43,
+        "presence": 58,
+        "air": 57,
+        "drive": 34
+      }
+    },
+    {
+      "id": "calm-analyst-soft-4-6",
+      "name": "Calm Analyst Soft",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Soft",
+      "tags": [
+        "calm analyst",
+        "soft",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 48,
+        "presence": 25,
+        "air": 47,
+        "drive": 14
+      }
+    },
+    {
+      "id": "calm-analyst-rich-4-7",
+      "name": "Calm Analyst Rich",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Rich",
+      "tags": [
+        "calm analyst",
+        "rich",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 45,
+        "air": 50,
+        "drive": 17
+      }
+    },
+    {
+      "id": "calm-analyst-crisp-4-8",
+      "name": "Calm Analyst Crisp",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Crisp",
+      "tags": [
+        "calm analyst",
+        "crisp",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 36,
+        "presence": 60,
+        "air": 65,
+        "drive": 22
+      }
+    },
+    {
+      "id": "calm-analyst-vintage-4-9",
+      "name": "Calm Analyst Vintage",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Vintage",
+      "tags": [
+        "calm analyst",
+        "vintage",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 48,
+        "presence": 42,
+        "air": 32,
+        "drive": 35
+      }
+    },
+    {
+      "id": "calm-analyst-intimate-4-10",
+      "name": "Calm Analyst Intimate",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Intimate",
+      "tags": [
+        "calm analyst",
+        "intimate",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 45,
+        "presence": 22,
+        "air": 58,
+        "drive": 7
+      }
+    },
+    {
+      "id": "calm-analyst-bold-4-11",
+      "name": "Calm Analyst Bold",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Bold",
+      "tags": [
+        "calm analyst",
+        "bold",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 52,
+        "presence": 60,
+        "air": 56,
+        "drive": 36
+      }
+    },
+    {
+      "id": "calm-analyst-smooth-4-12",
+      "name": "Calm Analyst Smooth",
+      "category": "Natural",
+      "description": "Quiet, measured and controlled delivery",
+      "variant": "Smooth",
+      "tags": [
+        "calm analyst",
+        "smooth",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 36,
+        "air": 56,
+        "drive": 12
+      }
+    },
+    {
+      "id": "radio-presenter-natural-5-0",
+      "name": "Radio Presenter Natural",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Natural",
+      "tags": [
+        "radio presenter",
+        "natural",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 53,
+        "air": 57,
+        "drive": 6
+      }
+    },
+    {
+      "id": "radio-presenter-warm-5-1",
+      "name": "Radio Presenter Warm",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Warm",
+      "tags": [
+        "radio presenter",
+        "warm",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 48,
+        "air": 49,
+        "drive": 19
+      }
+    },
+    {
+      "id": "radio-presenter-bright-5-2",
+      "name": "Radio Presenter Bright",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Bright",
+      "tags": [
+        "radio presenter",
+        "bright",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 41,
+        "presence": 68,
+        "air": 75,
+        "drive": 12
+      }
+    },
+    {
+      "id": "radio-presenter-dark-5-3",
+      "name": "Radio Presenter Dark",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Dark",
+      "tags": [
+        "radio presenter",
+        "dark",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 69,
+        "presence": 41,
+        "air": 37,
+        "drive": 13
+      }
+    },
+    {
+      "id": "radio-presenter-airy-5-4",
+      "name": "Radio Presenter Airy",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Airy",
+      "tags": [
+        "radio presenter",
+        "airy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 37,
+        "presence": 57,
+        "air": 81,
+        "drive": 16
+      }
+    },
+    {
+      "id": "radio-presenter-punchy-5-5",
+      "name": "Radio Presenter Punchy",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Punchy",
+      "tags": [
+        "radio presenter",
+        "punchy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 52,
+        "presence": 71,
+        "air": 62,
+        "drive": 24
+      }
+    },
+    {
+      "id": "radio-presenter-soft-5-6",
+      "name": "Radio Presenter Soft",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Soft",
+      "tags": [
+        "radio presenter",
+        "soft",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 57,
+        "presence": 38,
+        "air": 52,
+        "drive": 21
+      }
+    },
+    {
+      "id": "radio-presenter-rich-5-7",
+      "name": "Radio Presenter Rich",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Rich",
+      "tags": [
+        "radio presenter",
+        "rich",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 71,
+        "presence": 58,
+        "air": 55,
+        "drive": 24
+      }
+    },
+    {
+      "id": "radio-presenter-crisp-5-8",
+      "name": "Radio Presenter Crisp",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Crisp",
+      "tags": [
+        "radio presenter",
+        "crisp",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 45,
+        "presence": 73,
+        "air": 70,
+        "drive": 12
+      }
+    },
+    {
+      "id": "radio-presenter-vintage-5-9",
+      "name": "Radio Presenter Vintage",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Vintage",
+      "tags": [
+        "radio presenter",
+        "vintage",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 57,
+        "presence": 55,
+        "air": 37,
+        "drive": 42
+      }
+    },
+    {
+      "id": "radio-presenter-intimate-5-10",
+      "name": "Radio Presenter Intimate",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Intimate",
+      "tags": [
+        "radio presenter",
+        "intimate",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 35,
+        "air": 63,
+        "drive": 14
+      }
+    },
+    {
+      "id": "radio-presenter-bold-5-11",
+      "name": "Radio Presenter Bold",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Bold",
+      "tags": [
+        "radio presenter",
+        "bold",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 61,
+        "presence": 73,
+        "air": 61,
+        "drive": 26
+      }
+    },
+    {
+      "id": "radio-presenter-smooth-5-12",
+      "name": "Radio Presenter Smooth",
+      "category": "Professional",
+      "description": "Forward broadcast presence",
+      "variant": "Smooth",
+      "tags": [
+        "radio presenter",
+        "smooth",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 49,
+        "air": 61,
+        "drive": 19
+      }
+    },
+    {
+      "id": "gaming-commentator-natural-6-0",
+      "name": "Gaming Commentator Natural",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Natural",
+      "tags": [
+        "gaming commentator",
+        "natural",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 41,
+        "air": 33,
+        "drive": 13
+      }
+    },
+    {
+      "id": "gaming-commentator-warm-6-1",
+      "name": "Gaming Commentator Warm",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Warm",
+      "tags": [
+        "gaming commentator",
+        "warm",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 76,
+        "presence": 36,
+        "air": 25,
+        "drive": 9
+      }
+    },
+    {
+      "id": "gaming-commentator-bright-6-2",
+      "name": "Gaming Commentator Bright",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Bright",
+      "tags": [
+        "gaming commentator",
+        "bright",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 56,
+        "air": 51,
+        "drive": 19
+      }
+    },
+    {
+      "id": "gaming-commentator-dark-6-3",
+      "name": "Gaming Commentator Dark",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Dark",
+      "tags": [
+        "gaming commentator",
+        "dark",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 78,
+        "presence": 29,
+        "air": 13,
+        "drive": 20
+      }
+    },
+    {
+      "id": "gaming-commentator-airy-6-4",
+      "name": "Gaming Commentator Airy",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Airy",
+      "tags": [
+        "gaming commentator",
+        "airy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 46,
+        "presence": 45,
+        "air": 57,
+        "drive": 6
+      }
+    },
+    {
+      "id": "gaming-commentator-punchy-6-5",
+      "name": "Gaming Commentator Punchy",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Punchy",
+      "tags": [
+        "gaming commentator",
+        "punchy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 61,
+        "presence": 59,
+        "air": 38,
+        "drive": 31
+      }
+    },
+    {
+      "id": "gaming-commentator-soft-6-6",
+      "name": "Gaming Commentator Soft",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Soft",
+      "tags": [
+        "gaming commentator",
+        "soft",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 66,
+        "presence": 26,
+        "air": 28,
+        "drive": 11
+      }
+    },
+    {
+      "id": "gaming-commentator-rich-6-7",
+      "name": "Gaming Commentator Rich",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Rich",
+      "tags": [
+        "gaming commentator",
+        "rich",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 80,
+        "presence": 46,
+        "air": 31,
+        "drive": 14
+      }
+    },
+    {
+      "id": "gaming-commentator-crisp-6-8",
+      "name": "Gaming Commentator Crisp",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Crisp",
+      "tags": [
+        "gaming commentator",
+        "crisp",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 61,
+        "air": 46,
+        "drive": 19
+      }
+    },
+    {
+      "id": "gaming-commentator-vintage-6-9",
+      "name": "Gaming Commentator Vintage",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Vintage",
+      "tags": [
+        "gaming commentator",
+        "vintage",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 66,
+        "presence": 43,
+        "air": 13,
+        "drive": 32
+      }
+    },
+    {
+      "id": "gaming-commentator-intimate-6-10",
+      "name": "Gaming Commentator Intimate",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Intimate",
+      "tags": [
+        "gaming commentator",
+        "intimate",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 23,
+        "air": 39,
+        "drive": 21
+      }
+    },
+    {
+      "id": "gaming-commentator-bold-6-11",
+      "name": "Gaming Commentator Bold",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Bold",
+      "tags": [
+        "gaming commentator",
+        "bold",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 70,
+        "presence": 61,
+        "air": 37,
+        "drive": 33
+      }
+    },
+    {
+      "id": "gaming-commentator-smooth-6-12",
+      "name": "Gaming Commentator Smooth",
+      "category": "Streamer",
+      "description": "Dynamic, crisp gaming commentary",
+      "variant": "Smooth",
+      "tags": [
+        "gaming commentator",
+        "smooth",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 72,
+        "presence": 37,
+        "air": 37,
+        "drive": 9
+      }
+    },
+    {
+      "id": "documentary-natural-7-0",
+      "name": "Documentary Natural",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Natural",
+      "tags": [
+        "documentary",
+        "natural",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 36,
+        "presence": 54,
+        "air": 38,
+        "drive": 20
+      }
+    },
+    {
+      "id": "documentary-warm-7-1",
+      "name": "Documentary Warm",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Warm",
+      "tags": [
+        "documentary",
+        "warm",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 49,
+        "air": 30,
+        "drive": 16
+      }
+    },
+    {
+      "id": "documentary-bright-7-2",
+      "name": "Documentary Bright",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Bright",
+      "tags": [
+        "documentary",
+        "bright",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 28,
+        "presence": 69,
+        "air": 56,
+        "drive": 9
+      }
+    },
+    {
+      "id": "documentary-dark-7-3",
+      "name": "Documentary Dark",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Dark",
+      "tags": [
+        "documentary",
+        "dark",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 56,
+        "presence": 42,
+        "air": 18,
+        "drive": 27
+      }
+    },
+    {
+      "id": "documentary-airy-7-4",
+      "name": "Documentary Airy",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Airy",
+      "tags": [
+        "documentary",
+        "airy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 24,
+        "presence": 58,
+        "air": 62,
+        "drive": 13
+      }
+    },
+    {
+      "id": "documentary-punchy-7-5",
+      "name": "Documentary Punchy",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Punchy",
+      "tags": [
+        "documentary",
+        "punchy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 39,
+        "presence": 72,
+        "air": 43,
+        "drive": 21
+      }
+    },
+    {
+      "id": "documentary-soft-7-6",
+      "name": "Documentary Soft",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Soft",
+      "tags": [
+        "documentary",
+        "soft",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 44,
+        "presence": 39,
+        "air": 33,
+        "drive": 18
+      }
+    },
+    {
+      "id": "documentary-rich-7-7",
+      "name": "Documentary Rich",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Rich",
+      "tags": [
+        "documentary",
+        "rich",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 59,
+        "air": 36,
+        "drive": 21
+      }
+    },
+    {
+      "id": "documentary-crisp-7-8",
+      "name": "Documentary Crisp",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Crisp",
+      "tags": [
+        "documentary",
+        "crisp",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 32,
+        "presence": 74,
+        "air": 51,
+        "drive": 9
+      }
+    },
+    {
+      "id": "documentary-vintage-7-9",
+      "name": "Documentary Vintage",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Vintage",
+      "tags": [
+        "documentary",
+        "vintage",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 44,
+        "presence": 56,
+        "air": 18,
+        "drive": 39
+      }
+    },
+    {
+      "id": "documentary-intimate-7-10",
+      "name": "Documentary Intimate",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Intimate",
+      "tags": [
+        "documentary",
+        "intimate",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 41,
+        "presence": 36,
+        "air": 44,
+        "drive": 11
+      }
+    },
+    {
+      "id": "documentary-bold-7-11",
+      "name": "Documentary Bold",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Bold",
+      "tags": [
+        "documentary",
+        "bold",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 48,
+        "presence": 74,
+        "air": 42,
+        "drive": 23
+      }
+    },
+    {
+      "id": "documentary-smooth-7-12",
+      "name": "Documentary Smooth",
+      "category": "Narrator",
+      "description": "Dark, spacious documentary character",
+      "variant": "Smooth",
+      "tags": [
+        "documentary",
+        "smooth",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 50,
+        "air": 42,
+        "drive": 16
+      }
+    },
+    {
+      "id": "friendly-teacher-natural-8-0",
+      "name": "Friendly Teacher Natural",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Natural",
+      "tags": [
+        "friendly teacher",
+        "natural",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 45,
+        "presence": 42,
+        "air": 43,
+        "drive": 10
+      }
+    },
+    {
+      "id": "friendly-teacher-warm-8-1",
+      "name": "Friendly Teacher Warm",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Warm",
+      "tags": [
+        "friendly teacher",
+        "warm",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 37,
+        "air": 35,
+        "drive": 23
+      }
+    },
+    {
+      "id": "friendly-teacher-bright-8-2",
+      "name": "Friendly Teacher Bright",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Bright",
+      "tags": [
+        "friendly teacher",
+        "bright",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 37,
+        "presence": 57,
+        "air": 61,
+        "drive": 16
+      }
+    },
+    {
+      "id": "friendly-teacher-dark-8-3",
+      "name": "Friendly Teacher Dark",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Dark",
+      "tags": [
+        "friendly teacher",
+        "dark",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 65,
+        "presence": 30,
+        "air": 23,
+        "drive": 17
+      }
+    },
+    {
+      "id": "friendly-teacher-airy-8-4",
+      "name": "Friendly Teacher Airy",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Airy",
+      "tags": [
+        "friendly teacher",
+        "airy",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 33,
+        "presence": 46,
+        "air": 67,
+        "drive": 20
+      }
+    },
+    {
+      "id": "friendly-teacher-punchy-8-5",
+      "name": "Friendly Teacher Punchy",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Punchy",
+      "tags": [
+        "friendly teacher",
+        "punchy",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 48,
+        "presence": 60,
+        "air": 48,
+        "drive": 28
+      }
+    },
+    {
+      "id": "friendly-teacher-soft-8-6",
+      "name": "Friendly Teacher Soft",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Soft",
+      "tags": [
+        "friendly teacher",
+        "soft",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 53,
+        "presence": 27,
+        "air": 38,
+        "drive": 8
+      }
+    },
+    {
+      "id": "friendly-teacher-rich-8-7",
+      "name": "Friendly Teacher Rich",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Rich",
+      "tags": [
+        "friendly teacher",
+        "rich",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 47,
+        "air": 41,
+        "drive": 28
+      }
+    },
+    {
+      "id": "friendly-teacher-crisp-8-8",
+      "name": "Friendly Teacher Crisp",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Crisp",
+      "tags": [
+        "friendly teacher",
+        "crisp",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 41,
+        "presence": 62,
+        "air": 56,
+        "drive": 16
+      }
+    },
+    {
+      "id": "friendly-teacher-vintage-8-9",
+      "name": "Friendly Teacher Vintage",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Vintage",
+      "tags": [
+        "friendly teacher",
+        "vintage",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 53,
+        "presence": 44,
+        "air": 23,
+        "drive": 29
+      }
+    },
+    {
+      "id": "friendly-teacher-intimate-8-10",
+      "name": "Friendly Teacher Intimate",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Intimate",
+      "tags": [
+        "friendly teacher",
+        "intimate",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 24,
+        "air": 49,
+        "drive": 18
+      }
+    },
+    {
+      "id": "friendly-teacher-bold-8-11",
+      "name": "Friendly Teacher Bold",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Bold",
+      "tags": [
+        "friendly teacher",
+        "bold",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 57,
+        "presence": 62,
+        "air": 47,
+        "drive": 30
+      }
+    },
+    {
+      "id": "friendly-teacher-smooth-8-12",
+      "name": "Friendly Teacher Smooth",
+      "category": "Natural",
+      "description": "Open and approachable explanatory speech",
+      "variant": "Smooth",
+      "tags": [
+        "friendly teacher",
+        "smooth",
+        "natural"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 38,
+        "air": 47,
+        "drive": 6
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-natural-9-0",
+      "name": "Sci-Fi Synthetic Natural",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Natural",
+      "tags": [
+        "sci-fi synthetic",
+        "natural",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 55,
+        "air": 48,
+        "drive": 17
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-warm-9-1",
+      "name": "Sci-Fi Synthetic Warm",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Warm",
+      "tags": [
+        "sci-fi synthetic",
+        "warm",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 72,
+        "presence": 50,
+        "air": 40,
+        "drive": 13
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-bright-9-2",
+      "name": "Sci-Fi Synthetic Bright",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Bright",
+      "tags": [
+        "sci-fi synthetic",
+        "bright",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 46,
+        "presence": 70,
+        "air": 66,
+        "drive": 6
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-dark-9-3",
+      "name": "Sci-Fi Synthetic Dark",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Dark",
+      "tags": [
+        "sci-fi synthetic",
+        "dark",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 74,
+        "presence": 43,
+        "air": 28,
+        "drive": 24
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-airy-9-4",
+      "name": "Sci-Fi Synthetic Airy",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Airy",
+      "tags": [
+        "sci-fi synthetic",
+        "airy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 42,
+        "presence": 59,
+        "air": 72,
+        "drive": 10
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-punchy-9-5",
+      "name": "Sci-Fi Synthetic Punchy",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Punchy",
+      "tags": [
+        "sci-fi synthetic",
+        "punchy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 57,
+        "presence": 73,
+        "air": 53,
+        "drive": 35
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-soft-9-6",
+      "name": "Sci-Fi Synthetic Soft",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Soft",
+      "tags": [
+        "sci-fi synthetic",
+        "soft",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 40,
+        "air": 43,
+        "drive": 15
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-rich-9-7",
+      "name": "Sci-Fi Synthetic Rich",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Rich",
+      "tags": [
+        "sci-fi synthetic",
+        "rich",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 76,
+        "presence": 60,
+        "air": 46,
+        "drive": 18
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-crisp-9-8",
+      "name": "Sci-Fi Synthetic Crisp",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Crisp",
+      "tags": [
+        "sci-fi synthetic",
+        "crisp",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 75,
+        "air": 61,
+        "drive": 23
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-vintage-9-9",
+      "name": "Sci-Fi Synthetic Vintage",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Vintage",
+      "tags": [
+        "sci-fi synthetic",
+        "vintage",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 57,
+        "air": 28,
+        "drive": 36
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-intimate-9-10",
+      "name": "Sci-Fi Synthetic Intimate",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Intimate",
+      "tags": [
+        "sci-fi synthetic",
+        "intimate",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 37,
+        "air": 54,
+        "drive": 8
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-bold-9-11",
+      "name": "Sci-Fi Synthetic Bold",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Bold",
+      "tags": [
+        "sci-fi synthetic",
+        "bold",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 66,
+        "presence": 75,
+        "air": 52,
+        "drive": 37
+      }
+    },
+    {
+      "id": "sci-fi-synthetic-smooth-9-12",
+      "name": "Sci-Fi Synthetic Smooth",
+      "category": "Creative",
+      "description": "Stylized filtered electronic texture",
+      "variant": "Smooth",
+      "tags": [
+        "sci-fi synthetic",
+        "smooth",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 68,
+        "presence": 51,
+        "air": 52,
+        "drive": 13
+      }
+    },
+    {
+      "id": "vintage-telephone-natural-10-0",
+      "name": "Vintage Telephone Natural",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Natural",
+      "tags": [
+        "vintage telephone",
+        "natural",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 43,
+        "air": 53,
+        "drive": 7
+      }
+    },
+    {
+      "id": "vintage-telephone-warm-10-1",
+      "name": "Vintage Telephone Warm",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Warm",
+      "tags": [
+        "vintage telephone",
+        "warm",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 81,
+        "presence": 38,
+        "air": 45,
+        "drive": 20
+      }
+    },
+    {
+      "id": "vintage-telephone-bright-10-2",
+      "name": "Vintage Telephone Bright",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Bright",
+      "tags": [
+        "vintage telephone",
+        "bright",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 55,
+        "presence": 58,
+        "air": 71,
+        "drive": 13
+      }
+    },
+    {
+      "id": "vintage-telephone-dark-10-3",
+      "name": "Vintage Telephone Dark",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Dark",
+      "tags": [
+        "vintage telephone",
+        "dark",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 83,
+        "presence": 31,
+        "air": 33,
+        "drive": 14
+      }
+    },
+    {
+      "id": "vintage-telephone-airy-10-4",
+      "name": "Vintage Telephone Airy",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Airy",
+      "tags": [
+        "vintage telephone",
+        "airy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 51,
+        "presence": 47,
+        "air": 77,
+        "drive": 17
+      }
+    },
+    {
+      "id": "vintage-telephone-punchy-10-5",
+      "name": "Vintage Telephone Punchy",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Punchy",
+      "tags": [
+        "vintage telephone",
+        "punchy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 66,
+        "presence": 61,
+        "air": 58,
+        "drive": 25
+      }
+    },
+    {
+      "id": "vintage-telephone-soft-10-6",
+      "name": "Vintage Telephone Soft",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Soft",
+      "tags": [
+        "vintage telephone",
+        "soft",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 71,
+        "presence": 28,
+        "air": 48,
+        "drive": 5
+      }
+    },
+    {
+      "id": "vintage-telephone-rich-10-7",
+      "name": "Vintage Telephone Rich",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Rich",
+      "tags": [
+        "vintage telephone",
+        "rich",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 85,
+        "presence": 48,
+        "air": 51,
+        "drive": 25
+      }
+    },
+    {
+      "id": "vintage-telephone-crisp-10-8",
+      "name": "Vintage Telephone Crisp",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Crisp",
+      "tags": [
+        "vintage telephone",
+        "crisp",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 63,
+        "air": 66,
+        "drive": 13
+      }
+    },
+    {
+      "id": "vintage-telephone-vintage-10-9",
+      "name": "Vintage Telephone Vintage",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Vintage",
+      "tags": [
+        "vintage telephone",
+        "vintage",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 71,
+        "presence": 45,
+        "air": 33,
+        "drive": 43
+      }
+    },
+    {
+      "id": "vintage-telephone-intimate-10-10",
+      "name": "Vintage Telephone Intimate",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Intimate",
+      "tags": [
+        "vintage telephone",
+        "intimate",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 68,
+        "presence": 25,
+        "air": 59,
+        "drive": 15
+      }
+    },
+    {
+      "id": "vintage-telephone-bold-10-11",
+      "name": "Vintage Telephone Bold",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Bold",
+      "tags": [
+        "vintage telephone",
+        "bold",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 75,
+        "presence": 63,
+        "air": 57,
+        "drive": 27
+      }
+    },
+    {
+      "id": "vintage-telephone-smooth-10-12",
+      "name": "Vintage Telephone Smooth",
+      "category": "Creative",
+      "description": "Narrow-band retro telephone tone",
+      "variant": "Smooth",
+      "tags": [
+        "vintage telephone",
+        "smooth",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 77,
+        "presence": 39,
+        "air": 57,
+        "drive": 20
+      }
+    },
+    {
+      "id": "anime-inspired-character-natural-11-0",
+      "name": "Anime-inspired Character Natural",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Natural",
+      "tags": [
+        "anime-inspired character",
+        "natural",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 41,
+        "presence": 56,
+        "air": 58,
+        "drive": 14
+      }
+    },
+    {
+      "id": "anime-inspired-character-warm-11-1",
+      "name": "Anime-inspired Character Warm",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Warm",
+      "tags": [
+        "anime-inspired character",
+        "warm",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 51,
+        "air": 50,
+        "drive": 10
+      }
+    },
+    {
+      "id": "anime-inspired-character-bright-11-2",
+      "name": "Anime-inspired Character Bright",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Bright",
+      "tags": [
+        "anime-inspired character",
+        "bright",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 33,
+        "presence": 71,
+        "air": 76,
+        "drive": 20
+      }
+    },
+    {
+      "id": "anime-inspired-character-dark-11-3",
+      "name": "Anime-inspired Character Dark",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Dark",
+      "tags": [
+        "anime-inspired character",
+        "dark",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 61,
+        "presence": 44,
+        "air": 38,
+        "drive": 21
+      }
+    },
+    {
+      "id": "anime-inspired-character-airy-11-4",
+      "name": "Anime-inspired Character Airy",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Airy",
+      "tags": [
+        "anime-inspired character",
+        "airy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 29,
+        "presence": 60,
+        "air": 82,
+        "drive": 7
+      }
+    },
+    {
+      "id": "anime-inspired-character-punchy-11-5",
+      "name": "Anime-inspired Character Punchy",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Punchy",
+      "tags": [
+        "anime-inspired character",
+        "punchy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 44,
+        "presence": 74,
+        "air": 63,
+        "drive": 32
+      }
+    },
+    {
+      "id": "anime-inspired-character-soft-11-6",
+      "name": "Anime-inspired Character Soft",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Soft",
+      "tags": [
+        "anime-inspired character",
+        "soft",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 41,
+        "air": 53,
+        "drive": 12
+      }
+    },
+    {
+      "id": "anime-inspired-character-rich-11-7",
+      "name": "Anime-inspired Character Rich",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Rich",
+      "tags": [
+        "anime-inspired character",
+        "rich",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 61,
+        "air": 56,
+        "drive": 15
+      }
+    },
+    {
+      "id": "anime-inspired-character-crisp-11-8",
+      "name": "Anime-inspired Character Crisp",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Crisp",
+      "tags": [
+        "anime-inspired character",
+        "crisp",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 37,
+        "presence": 76,
+        "air": 71,
+        "drive": 20
+      }
+    },
+    {
+      "id": "anime-inspired-character-vintage-11-9",
+      "name": "Anime-inspired Character Vintage",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Vintage",
+      "tags": [
+        "anime-inspired character",
+        "vintage",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 58,
+        "air": 38,
+        "drive": 33
+      }
+    },
+    {
+      "id": "anime-inspired-character-intimate-11-10",
+      "name": "Anime-inspired Character Intimate",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Intimate",
+      "tags": [
+        "anime-inspired character",
+        "intimate",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 46,
+        "presence": 38,
+        "air": 64,
+        "drive": 5
+      }
+    },
+    {
+      "id": "anime-inspired-character-bold-11-11",
+      "name": "Anime-inspired Character Bold",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Bold",
+      "tags": [
+        "anime-inspired character",
+        "bold",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 53,
+        "presence": 76,
+        "air": 62,
+        "drive": 34
+      }
+    },
+    {
+      "id": "anime-inspired-character-smooth-11-12",
+      "name": "Anime-inspired Character Smooth",
+      "category": "Creative",
+      "description": "Expressive stylized character tone; original profile",
+      "variant": "Smooth",
+      "tags": [
+        "anime-inspired character",
+        "smooth",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 55,
+        "presence": 52,
+        "air": 62,
+        "drive": 10
+      }
+    },
+    {
+      "id": "news-anchor-natural-12-0",
+      "name": "News Anchor Natural",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Natural",
+      "tags": [
+        "news anchor",
+        "natural",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 44,
+        "air": 34,
+        "drive": 21
+      }
+    },
+    {
+      "id": "news-anchor-warm-12-1",
+      "name": "News Anchor Warm",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Warm",
+      "tags": [
+        "news anchor",
+        "warm",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 68,
+        "presence": 39,
+        "air": 26,
+        "drive": 17
+      }
+    },
+    {
+      "id": "news-anchor-bright-12-2",
+      "name": "News Anchor Bright",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Bright",
+      "tags": [
+        "news anchor",
+        "bright",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 42,
+        "presence": 59,
+        "air": 52,
+        "drive": 10
+      }
+    },
+    {
+      "id": "news-anchor-dark-12-3",
+      "name": "News Anchor Dark",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Dark",
+      "tags": [
+        "news anchor",
+        "dark",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 70,
+        "presence": 32,
+        "air": 14,
+        "drive": 28
+      }
+    },
+    {
+      "id": "news-anchor-airy-12-4",
+      "name": "News Anchor Airy",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Airy",
+      "tags": [
+        "news anchor",
+        "airy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 38,
+        "presence": 48,
+        "air": 58,
+        "drive": 14
+      }
+    },
+    {
+      "id": "news-anchor-punchy-12-5",
+      "name": "News Anchor Punchy",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Punchy",
+      "tags": [
+        "news anchor",
+        "punchy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 53,
+        "presence": 62,
+        "air": 39,
+        "drive": 22
+      }
+    },
+    {
+      "id": "news-anchor-soft-12-6",
+      "name": "News Anchor Soft",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Soft",
+      "tags": [
+        "news anchor",
+        "soft",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 29,
+        "air": 29,
+        "drive": 19
+      }
+    },
+    {
+      "id": "news-anchor-rich-12-7",
+      "name": "News Anchor Rich",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Rich",
+      "tags": [
+        "news anchor",
+        "rich",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 72,
+        "presence": 49,
+        "air": 32,
+        "drive": 22
+      }
+    },
+    {
+      "id": "news-anchor-crisp-12-8",
+      "name": "News Anchor Crisp",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Crisp",
+      "tags": [
+        "news anchor",
+        "crisp",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 46,
+        "presence": 64,
+        "air": 47,
+        "drive": 10
+      }
+    },
+    {
+      "id": "news-anchor-vintage-12-9",
+      "name": "News Anchor Vintage",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Vintage",
+      "tags": [
+        "news anchor",
+        "vintage",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 46,
+        "air": 14,
+        "drive": 40
+      }
+    },
+    {
+      "id": "news-anchor-intimate-12-10",
+      "name": "News Anchor Intimate",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Intimate",
+      "tags": [
+        "news anchor",
+        "intimate",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 55,
+        "presence": 26,
+        "air": 40,
+        "drive": 12
+      }
+    },
+    {
+      "id": "news-anchor-bold-12-11",
+      "name": "News Anchor Bold",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Bold",
+      "tags": [
+        "news anchor",
+        "bold",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 64,
+        "air": 38,
+        "drive": 24
+      }
+    },
+    {
+      "id": "news-anchor-smooth-12-12",
+      "name": "News Anchor Smooth",
+      "category": "Professional",
+      "description": "Steady intelligible broadcast tone",
+      "variant": "Smooth",
+      "tags": [
+        "news anchor",
+        "smooth",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 64,
+        "presence": 40,
+        "air": 38,
+        "drive": 17
+      }
+    },
+    {
+      "id": "soft-whisper-natural-13-0",
+      "name": "Soft Whisper Natural",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Natural",
+      "tags": [
+        "soft whisper",
+        "natural",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 57,
+        "air": 39,
+        "drive": 11
+      }
+    },
+    {
+      "id": "soft-whisper-warm-13-1",
+      "name": "Soft Whisper Warm",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Warm",
+      "tags": [
+        "soft whisper",
+        "warm",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 77,
+        "presence": 52,
+        "air": 31,
+        "drive": 7
+      }
+    },
+    {
+      "id": "soft-whisper-bright-13-2",
+      "name": "Soft Whisper Bright",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Bright",
+      "tags": [
+        "soft whisper",
+        "bright",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 51,
+        "presence": 72,
+        "air": 57,
+        "drive": 17
+      }
+    },
+    {
+      "id": "soft-whisper-dark-13-3",
+      "name": "Soft Whisper Dark",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Dark",
+      "tags": [
+        "soft whisper",
+        "dark",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 79,
+        "presence": 45,
+        "air": 19,
+        "drive": 18
+      }
+    },
+    {
+      "id": "soft-whisper-airy-13-4",
+      "name": "Soft Whisper Airy",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Airy",
+      "tags": [
+        "soft whisper",
+        "airy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 47,
+        "presence": 61,
+        "air": 63,
+        "drive": 21
+      }
+    },
+    {
+      "id": "soft-whisper-punchy-13-5",
+      "name": "Soft Whisper Punchy",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Punchy",
+      "tags": [
+        "soft whisper",
+        "punchy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 75,
+        "air": 44,
+        "drive": 29
+      }
+    },
+    {
+      "id": "soft-whisper-soft-13-6",
+      "name": "Soft Whisper Soft",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Soft",
+      "tags": [
+        "soft whisper",
+        "soft",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 42,
+        "air": 34,
+        "drive": 9
+      }
+    },
+    {
+      "id": "soft-whisper-rich-13-7",
+      "name": "Soft Whisper Rich",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Rich",
+      "tags": [
+        "soft whisper",
+        "rich",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 81,
+        "presence": 62,
+        "air": 37,
+        "drive": 29
+      }
+    },
+    {
+      "id": "soft-whisper-crisp-13-8",
+      "name": "Soft Whisper Crisp",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Crisp",
+      "tags": [
+        "soft whisper",
+        "crisp",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 55,
+        "presence": 77,
+        "air": 52,
+        "drive": 17
+      }
+    },
+    {
+      "id": "soft-whisper-vintage-13-9",
+      "name": "Soft Whisper Vintage",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Vintage",
+      "tags": [
+        "soft whisper",
+        "vintage",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 59,
+        "air": 19,
+        "drive": 30
+      }
+    },
+    {
+      "id": "soft-whisper-intimate-13-10",
+      "name": "Soft Whisper Intimate",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Intimate",
+      "tags": [
+        "soft whisper",
+        "intimate",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 64,
+        "presence": 39,
+        "air": 45,
+        "drive": 19
+      }
+    },
+    {
+      "id": "soft-whisper-bold-13-11",
+      "name": "Soft Whisper Bold",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Bold",
+      "tags": [
+        "soft whisper",
+        "bold",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 71,
+        "presence": 77,
+        "air": 43,
+        "drive": 31
+      }
+    },
+    {
+      "id": "soft-whisper-smooth-13-12",
+      "name": "Soft Whisper Smooth",
+      "category": "Creative",
+      "description": "Close, low-drive soft-spoken character",
+      "variant": "Smooth",
+      "tags": [
+        "soft whisper",
+        "smooth",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 73,
+        "presence": 53,
+        "air": 43,
+        "drive": 7
+      }
+    },
+    {
+      "id": "sports-caster-natural-14-0",
+      "name": "Sports Caster Natural",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Natural",
+      "tags": [
+        "sports caster",
+        "natural",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 37,
+        "presence": 45,
+        "air": 44,
+        "drive": 18
+      }
+    },
+    {
+      "id": "sports-caster-warm-14-1",
+      "name": "Sports Caster Warm",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Warm",
+      "tags": [
+        "sports caster",
+        "warm",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 55,
+        "presence": 40,
+        "air": 36,
+        "drive": 14
+      }
+    },
+    {
+      "id": "sports-caster-bright-14-2",
+      "name": "Sports Caster Bright",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Bright",
+      "tags": [
+        "sports caster",
+        "bright",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 29,
+        "presence": 60,
+        "air": 62,
+        "drive": 7
+      }
+    },
+    {
+      "id": "sports-caster-dark-14-3",
+      "name": "Sports Caster Dark",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Dark",
+      "tags": [
+        "sports caster",
+        "dark",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 57,
+        "presence": 33,
+        "air": 24,
+        "drive": 25
+      }
+    },
+    {
+      "id": "sports-caster-airy-14-4",
+      "name": "Sports Caster Airy",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Airy",
+      "tags": [
+        "sports caster",
+        "airy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 25,
+        "presence": 49,
+        "air": 68,
+        "drive": 11
+      }
+    },
+    {
+      "id": "sports-caster-punchy-14-5",
+      "name": "Sports Caster Punchy",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Punchy",
+      "tags": [
+        "sports caster",
+        "punchy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 40,
+        "presence": 63,
+        "air": 49,
+        "drive": 19
+      }
+    },
+    {
+      "id": "sports-caster-soft-14-6",
+      "name": "Sports Caster Soft",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Soft",
+      "tags": [
+        "sports caster",
+        "soft",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 45,
+        "presence": 30,
+        "air": 39,
+        "drive": 16
+      }
+    },
+    {
+      "id": "sports-caster-rich-14-7",
+      "name": "Sports Caster Rich",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Rich",
+      "tags": [
+        "sports caster",
+        "rich",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 50,
+        "air": 42,
+        "drive": 19
+      }
+    },
+    {
+      "id": "sports-caster-crisp-14-8",
+      "name": "Sports Caster Crisp",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Crisp",
+      "tags": [
+        "sports caster",
+        "crisp",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 33,
+        "presence": 65,
+        "air": 57,
+        "drive": 24
+      }
+    },
+    {
+      "id": "sports-caster-vintage-14-9",
+      "name": "Sports Caster Vintage",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Vintage",
+      "tags": [
+        "sports caster",
+        "vintage",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 45,
+        "presence": 47,
+        "air": 24,
+        "drive": 37
+      }
+    },
+    {
+      "id": "sports-caster-intimate-14-10",
+      "name": "Sports Caster Intimate",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Intimate",
+      "tags": [
+        "sports caster",
+        "intimate",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 42,
+        "presence": 27,
+        "air": 50,
+        "drive": 9
+      }
+    },
+    {
+      "id": "sports-caster-bold-14-11",
+      "name": "Sports Caster Bold",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Bold",
+      "tags": [
+        "sports caster",
+        "bold",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 65,
+        "air": 48,
+        "drive": 38
+      }
+    },
+    {
+      "id": "sports-caster-smooth-14-12",
+      "name": "Sports Caster Smooth",
+      "category": "Streamer",
+      "description": "Assertive play-by-play presence",
+      "variant": "Smooth",
+      "tags": [
+        "sports caster",
+        "smooth",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 51,
+        "presence": 41,
+        "air": 48,
+        "drive": 14
+      }
+    },
+    {
+      "id": "warm-storyteller-natural-15-0",
+      "name": "Warm Storyteller Natural",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Natural",
+      "tags": [
+        "warm storyteller",
+        "natural",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 46,
+        "presence": 58,
+        "air": 49,
+        "drive": 8
+      }
+    },
+    {
+      "id": "warm-storyteller-warm-15-1",
+      "name": "Warm Storyteller Warm",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Warm",
+      "tags": [
+        "warm storyteller",
+        "warm",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 64,
+        "presence": 53,
+        "air": 41,
+        "drive": 21
+      }
+    },
+    {
+      "id": "warm-storyteller-bright-15-2",
+      "name": "Warm Storyteller Bright",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Bright",
+      "tags": [
+        "warm storyteller",
+        "bright",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 38,
+        "presence": 73,
+        "air": 67,
+        "drive": 14
+      }
+    },
+    {
+      "id": "warm-storyteller-dark-15-3",
+      "name": "Warm Storyteller Dark",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Dark",
+      "tags": [
+        "warm storyteller",
+        "dark",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 66,
+        "presence": 46,
+        "air": 29,
+        "drive": 15
+      }
+    },
+    {
+      "id": "warm-storyteller-airy-15-4",
+      "name": "Warm Storyteller Airy",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Airy",
+      "tags": [
+        "warm storyteller",
+        "airy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 34,
+        "presence": 62,
+        "air": 73,
+        "drive": 18
+      }
+    },
+    {
+      "id": "warm-storyteller-punchy-15-5",
+      "name": "Warm Storyteller Punchy",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Punchy",
+      "tags": [
+        "warm storyteller",
+        "punchy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 49,
+        "presence": 76,
+        "air": 54,
+        "drive": 26
+      }
+    },
+    {
+      "id": "warm-storyteller-soft-15-6",
+      "name": "Warm Storyteller Soft",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Soft",
+      "tags": [
+        "warm storyteller",
+        "soft",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 43,
+        "air": 44,
+        "drive": 6
+      }
+    },
+    {
+      "id": "warm-storyteller-rich-15-7",
+      "name": "Warm Storyteller Rich",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Rich",
+      "tags": [
+        "warm storyteller",
+        "rich",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 68,
+        "presence": 63,
+        "air": 47,
+        "drive": 26
+      }
+    },
+    {
+      "id": "warm-storyteller-crisp-15-8",
+      "name": "Warm Storyteller Crisp",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Crisp",
+      "tags": [
+        "warm storyteller",
+        "crisp",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 42,
+        "presence": 78,
+        "air": 62,
+        "drive": 14
+      }
+    },
+    {
+      "id": "warm-storyteller-vintage-15-9",
+      "name": "Warm Storyteller Vintage",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Vintage",
+      "tags": [
+        "warm storyteller",
+        "vintage",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 60,
+        "air": 29,
+        "drive": 27
+      }
+    },
+    {
+      "id": "warm-storyteller-intimate-15-10",
+      "name": "Warm Storyteller Intimate",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Intimate",
+      "tags": [
+        "warm storyteller",
+        "intimate",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 51,
+        "presence": 40,
+        "air": 55,
+        "drive": 16
+      }
+    },
+    {
+      "id": "warm-storyteller-bold-15-11",
+      "name": "Warm Storyteller Bold",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Bold",
+      "tags": [
+        "warm storyteller",
+        "bold",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 78,
+        "air": 53,
+        "drive": 28
+      }
+    },
+    {
+      "id": "warm-storyteller-smooth-15-12",
+      "name": "Warm Storyteller Smooth",
+      "category": "Narrator",
+      "description": "Rounded and gentle story narration",
+      "variant": "Smooth",
+      "tags": [
+        "warm storyteller",
+        "smooth",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 60,
+        "presence": 54,
+        "air": 53,
+        "drive": 21
+      }
+    },
+    {
+      "id": "tech-reviewer-natural-16-0",
+      "name": "Tech Reviewer Natural",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Natural",
+      "tags": [
+        "tech reviewer",
+        "natural",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 55,
+        "presence": 46,
+        "air": 54,
+        "drive": 15
+      }
+    },
+    {
+      "id": "tech-reviewer-warm-16-1",
+      "name": "Tech Reviewer Warm",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Warm",
+      "tags": [
+        "tech reviewer",
+        "warm",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 73,
+        "presence": 41,
+        "air": 46,
+        "drive": 11
+      }
+    },
+    {
+      "id": "tech-reviewer-bright-16-2",
+      "name": "Tech Reviewer Bright",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Bright",
+      "tags": [
+        "tech reviewer",
+        "bright",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 47,
+        "presence": 61,
+        "air": 72,
+        "drive": 21
+      }
+    },
+    {
+      "id": "tech-reviewer-dark-16-3",
+      "name": "Tech Reviewer Dark",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Dark",
+      "tags": [
+        "tech reviewer",
+        "dark",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 75,
+        "presence": 34,
+        "air": 34,
+        "drive": 22
+      }
+    },
+    {
+      "id": "tech-reviewer-airy-16-4",
+      "name": "Tech Reviewer Airy",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Airy",
+      "tags": [
+        "tech reviewer",
+        "airy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 43,
+        "presence": 50,
+        "air": 78,
+        "drive": 8
+      }
+    },
+    {
+      "id": "tech-reviewer-punchy-16-5",
+      "name": "Tech Reviewer Punchy",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Punchy",
+      "tags": [
+        "tech reviewer",
+        "punchy",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 58,
+        "presence": 64,
+        "air": 59,
+        "drive": 33
+      }
+    },
+    {
+      "id": "tech-reviewer-soft-16-6",
+      "name": "Tech Reviewer Soft",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Soft",
+      "tags": [
+        "tech reviewer",
+        "soft",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 31,
+        "air": 49,
+        "drive": 13
+      }
+    },
+    {
+      "id": "tech-reviewer-rich-16-7",
+      "name": "Tech Reviewer Rich",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Rich",
+      "tags": [
+        "tech reviewer",
+        "rich",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 77,
+        "presence": 51,
+        "air": 52,
+        "drive": 16
+      }
+    },
+    {
+      "id": "tech-reviewer-crisp-16-8",
+      "name": "Tech Reviewer Crisp",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Crisp",
+      "tags": [
+        "tech reviewer",
+        "crisp",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 51,
+        "presence": 66,
+        "air": 67,
+        "drive": 21
+      }
+    },
+    {
+      "id": "tech-reviewer-vintage-16-9",
+      "name": "Tech Reviewer Vintage",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Vintage",
+      "tags": [
+        "tech reviewer",
+        "vintage",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 48,
+        "air": 34,
+        "drive": 34
+      }
+    },
+    {
+      "id": "tech-reviewer-intimate-16-10",
+      "name": "Tech Reviewer Intimate",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Intimate",
+      "tags": [
+        "tech reviewer",
+        "intimate",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 60,
+        "presence": 28,
+        "air": 60,
+        "drive": 6
+      }
+    },
+    {
+      "id": "tech-reviewer-bold-16-11",
+      "name": "Tech Reviewer Bold",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Bold",
+      "tags": [
+        "tech reviewer",
+        "bold",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 66,
+        "air": 58,
+        "drive": 35
+      }
+    },
+    {
+      "id": "tech-reviewer-smooth-16-12",
+      "name": "Tech Reviewer Smooth",
+      "category": "Streamer",
+      "description": "Precise, bright tech commentary",
+      "variant": "Smooth",
+      "tags": [
+        "tech reviewer",
+        "smooth",
+        "streamer"
+      ],
+      "profile": {
+        "warmth": 69,
+        "presence": 42,
+        "air": 58,
+        "drive": 11
+      }
+    },
+    {
+      "id": "trailer-voice-natural-17-0",
+      "name": "Trailer Voice Natural",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Natural",
+      "tags": [
+        "trailer voice",
+        "natural",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 64,
+        "presence": 59,
+        "air": 59,
+        "drive": 5
+      }
+    },
+    {
+      "id": "trailer-voice-warm-17-1",
+      "name": "Trailer Voice Warm",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Warm",
+      "tags": [
+        "trailer voice",
+        "warm",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 82,
+        "presence": 54,
+        "air": 51,
+        "drive": 18
+      }
+    },
+    {
+      "id": "trailer-voice-bright-17-2",
+      "name": "Trailer Voice Bright",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Bright",
+      "tags": [
+        "trailer voice",
+        "bright",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 56,
+        "presence": 74,
+        "air": 77,
+        "drive": 11
+      }
+    },
+    {
+      "id": "trailer-voice-dark-17-3",
+      "name": "Trailer Voice Dark",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Dark",
+      "tags": [
+        "trailer voice",
+        "dark",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 84,
+        "presence": 47,
+        "air": 39,
+        "drive": 29
+      }
+    },
+    {
+      "id": "trailer-voice-airy-17-4",
+      "name": "Trailer Voice Airy",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Airy",
+      "tags": [
+        "trailer voice",
+        "airy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 52,
+        "presence": 63,
+        "air": 83,
+        "drive": 15
+      }
+    },
+    {
+      "id": "trailer-voice-punchy-17-5",
+      "name": "Trailer Voice Punchy",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Punchy",
+      "tags": [
+        "trailer voice",
+        "punchy",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 67,
+        "presence": 77,
+        "air": 64,
+        "drive": 23
+      }
+    },
+    {
+      "id": "trailer-voice-soft-17-6",
+      "name": "Trailer Voice Soft",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Soft",
+      "tags": [
+        "trailer voice",
+        "soft",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 72,
+        "presence": 44,
+        "air": 54,
+        "drive": 20
+      }
+    },
+    {
+      "id": "trailer-voice-rich-17-7",
+      "name": "Trailer Voice Rich",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Rich",
+      "tags": [
+        "trailer voice",
+        "rich",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 86,
+        "presence": 64,
+        "air": 57,
+        "drive": 23
+      }
+    },
+    {
+      "id": "trailer-voice-crisp-17-8",
+      "name": "Trailer Voice Crisp",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Crisp",
+      "tags": [
+        "trailer voice",
+        "crisp",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 60,
+        "presence": 79,
+        "air": 72,
+        "drive": 11
+      }
+    },
+    {
+      "id": "trailer-voice-vintage-17-9",
+      "name": "Trailer Voice Vintage",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Vintage",
+      "tags": [
+        "trailer voice",
+        "vintage",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 72,
+        "presence": 61,
+        "air": 39,
+        "drive": 41
+      }
+    },
+    {
+      "id": "trailer-voice-intimate-17-10",
+      "name": "Trailer Voice Intimate",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Intimate",
+      "tags": [
+        "trailer voice",
+        "intimate",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 69,
+        "presence": 41,
+        "air": 65,
+        "drive": 13
+      }
+    },
+    {
+      "id": "trailer-voice-bold-17-11",
+      "name": "Trailer Voice Bold",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Bold",
+      "tags": [
+        "trailer voice",
+        "bold",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 76,
+        "presence": 79,
+        "air": 63,
+        "drive": 25
+      }
+    },
+    {
+      "id": "trailer-voice-smooth-17-12",
+      "name": "Trailer Voice Smooth",
+      "category": "Narrator",
+      "description": "Dramatic, dense trailer-style processing",
+      "variant": "Smooth",
+      "tags": [
+        "trailer voice",
+        "smooth",
+        "narrator"
+      ],
+      "profile": {
+        "warmth": 78,
+        "presence": 55,
+        "air": 63,
+        "drive": 18
+      }
+    },
+    {
+      "id": "bright-commercial-natural-18-0",
+      "name": "Bright Commercial Natural",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Natural",
+      "tags": [
+        "bright commercial",
+        "natural",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 42,
+        "presence": 47,
+        "air": 35,
+        "drive": 12
+      }
+    },
+    {
+      "id": "bright-commercial-warm-18-1",
+      "name": "Bright Commercial Warm",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Warm",
+      "tags": [
+        "bright commercial",
+        "warm",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 60,
+        "presence": 42,
+        "air": 27,
+        "drive": 8
+      }
+    },
+    {
+      "id": "bright-commercial-bright-18-2",
+      "name": "Bright Commercial Bright",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Bright",
+      "tags": [
+        "bright commercial",
+        "bright",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 34,
+        "presence": 62,
+        "air": 53,
+        "drive": 18
+      }
+    },
+    {
+      "id": "bright-commercial-dark-18-3",
+      "name": "Bright Commercial Dark",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Dark",
+      "tags": [
+        "bright commercial",
+        "dark",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 62,
+        "presence": 35,
+        "air": 15,
+        "drive": 19
+      }
+    },
+    {
+      "id": "bright-commercial-airy-18-4",
+      "name": "Bright Commercial Airy",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Airy",
+      "tags": [
+        "bright commercial",
+        "airy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 30,
+        "presence": 51,
+        "air": 59,
+        "drive": 5
+      }
+    },
+    {
+      "id": "bright-commercial-punchy-18-5",
+      "name": "Bright Commercial Punchy",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Punchy",
+      "tags": [
+        "bright commercial",
+        "punchy",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 45,
+        "presence": 65,
+        "air": 40,
+        "drive": 30
+      }
+    },
+    {
+      "id": "bright-commercial-soft-18-6",
+      "name": "Bright Commercial Soft",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Soft",
+      "tags": [
+        "bright commercial",
+        "soft",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 32,
+        "air": 30,
+        "drive": 10
+      }
+    },
+    {
+      "id": "bright-commercial-rich-18-7",
+      "name": "Bright Commercial Rich",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Rich",
+      "tags": [
+        "bright commercial",
+        "rich",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 64,
+        "presence": 52,
+        "air": 33,
+        "drive": 30
+      }
+    },
+    {
+      "id": "bright-commercial-crisp-18-8",
+      "name": "Bright Commercial Crisp",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Crisp",
+      "tags": [
+        "bright commercial",
+        "crisp",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 38,
+        "presence": 67,
+        "air": 48,
+        "drive": 18
+      }
+    },
+    {
+      "id": "bright-commercial-vintage-18-9",
+      "name": "Bright Commercial Vintage",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Vintage",
+      "tags": [
+        "bright commercial",
+        "vintage",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 50,
+        "presence": 49,
+        "air": 15,
+        "drive": 31
+      }
+    },
+    {
+      "id": "bright-commercial-intimate-18-10",
+      "name": "Bright Commercial Intimate",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Intimate",
+      "tags": [
+        "bright commercial",
+        "intimate",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 47,
+        "presence": 29,
+        "air": 41,
+        "drive": 20
+      }
+    },
+    {
+      "id": "bright-commercial-bold-18-11",
+      "name": "Bright Commercial Bold",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Bold",
+      "tags": [
+        "bright commercial",
+        "bold",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 67,
+        "air": 39,
+        "drive": 32
+      }
+    },
+    {
+      "id": "bright-commercial-smooth-18-12",
+      "name": "Bright Commercial Smooth",
+      "category": "Professional",
+      "description": "Polished upbeat commercial read",
+      "variant": "Smooth",
+      "tags": [
+        "bright commercial",
+        "smooth",
+        "professional"
+      ],
+      "profile": {
+        "warmth": 56,
+        "presence": 43,
+        "air": 39,
+        "drive": 8
+      }
+    },
+    {
+      "id": "lo-fi-radio-natural-19-0",
+      "name": "Lo-fi Radio Natural",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Natural",
+      "tags": [
+        "lo-fi radio",
+        "natural",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 51,
+        "presence": 60,
+        "air": 40,
+        "drive": 19
+      }
+    },
+    {
+      "id": "lo-fi-radio-warm-19-1",
+      "name": "Lo-fi Radio Warm",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Warm",
+      "tags": [
+        "lo-fi radio",
+        "warm",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 69,
+        "presence": 55,
+        "air": 32,
+        "drive": 15
+      }
+    },
+    {
+      "id": "lo-fi-radio-bright-19-2",
+      "name": "Lo-fi Radio Bright",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Bright",
+      "tags": [
+        "lo-fi radio",
+        "bright",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 43,
+        "presence": 75,
+        "air": 58,
+        "drive": 8
+      }
+    },
+    {
+      "id": "lo-fi-radio-dark-19-3",
+      "name": "Lo-fi Radio Dark",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Dark",
+      "tags": [
+        "lo-fi radio",
+        "dark",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 71,
+        "presence": 48,
+        "air": 20,
+        "drive": 26
+      }
+    },
+    {
+      "id": "lo-fi-radio-airy-19-4",
+      "name": "Lo-fi Radio Airy",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Airy",
+      "tags": [
+        "lo-fi radio",
+        "airy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 39,
+        "presence": 64,
+        "air": 64,
+        "drive": 12
+      }
+    },
+    {
+      "id": "lo-fi-radio-punchy-19-5",
+      "name": "Lo-fi Radio Punchy",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Punchy",
+      "tags": [
+        "lo-fi radio",
+        "punchy",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 54,
+        "presence": 78,
+        "air": 45,
+        "drive": 20
+      }
+    },
+    {
+      "id": "lo-fi-radio-soft-19-6",
+      "name": "Lo-fi Radio Soft",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Soft",
+      "tags": [
+        "lo-fi radio",
+        "soft",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 45,
+        "air": 35,
+        "drive": 17
+      }
+    },
+    {
+      "id": "lo-fi-radio-rich-19-7",
+      "name": "Lo-fi Radio Rich",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Rich",
+      "tags": [
+        "lo-fi radio",
+        "rich",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 73,
+        "presence": 65,
+        "air": 38,
+        "drive": 20
+      }
+    },
+    {
+      "id": "lo-fi-radio-crisp-19-8",
+      "name": "Lo-fi Radio Crisp",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Crisp",
+      "tags": [
+        "lo-fi radio",
+        "crisp",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 47,
+        "presence": 80,
+        "air": 53,
+        "drive": 8
+      }
+    },
+    {
+      "id": "lo-fi-radio-vintage-19-9",
+      "name": "Lo-fi Radio Vintage",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Vintage",
+      "tags": [
+        "lo-fi radio",
+        "vintage",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 59,
+        "presence": 62,
+        "air": 20,
+        "drive": 38
+      }
+    },
+    {
+      "id": "lo-fi-radio-intimate-19-10",
+      "name": "Lo-fi Radio Intimate",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Intimate",
+      "tags": [
+        "lo-fi radio",
+        "intimate",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 56,
+        "presence": 42,
+        "air": 46,
+        "drive": 10
+      }
+    },
+    {
+      "id": "lo-fi-radio-bold-19-11",
+      "name": "Lo-fi Radio Bold",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Bold",
+      "tags": [
+        "lo-fi radio",
+        "bold",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 63,
+        "presence": 80,
+        "air": 44,
+        "drive": 39
+      }
+    },
+    {
+      "id": "lo-fi-radio-smooth-19-12",
+      "name": "Lo-fi Radio Smooth",
+      "category": "Creative",
+      "description": "Softened vintage texture",
+      "variant": "Smooth",
+      "tags": [
+        "lo-fi radio",
+        "smooth",
+        "creative"
+      ],
+      "profile": {
+        "warmth": 65,
+        "presence": 56,
+        "air": 44,
+        "drive": 15
+      }
+    }
+  ]
+}
