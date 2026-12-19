@@ -83,11 +83,11 @@ A Manifest V3 side-panel build is available in `extension/`. It opens as a full-
 
 ### Expanded style library
 
-The extension includes 260 searchable style recipes across streamer, narrator, professional, natural, and creative categories. Search, filter, favourite, and apply styles from the side panel. The recipes vary EQ and saturation settings; they are not 260 trained AI models.
+The extension includes 260 searchable style recipes across streamer, narrator, professional, natural, and creative categories. Search, filter, favourite, and apply styles from the side panel. Each recipe now carries its own tone EQ, saturation, adaptive noise gate, de-esser, compression and room-ambience settings. These remain 260 DSP style recipes, not 260 trained AI voice models.
 
 ### Current extension capability boundary
 
-The extension currently provides local microphone capture, browser DSP preview, a waveform scope, style selection, and favourites. It does **not** yet replace a website's microphone, expose a system-wide virtual microphone, or perform neural RVC inference. Those require a separately integrated conversion runtime and audio-routing layer. Do not describe a DSP recipe as a cloned or neural voice.
+The extension currently provides local microphone capture, a real-time Web Audio chain with rumble filtering, adaptive gate and sibilance control, multi-stage dynamics, subtle convolution room ambience, a waveform scope, style selection, and favourites. It does **not** yet replace a website's microphone, expose a system-wide virtual microphone, or perform neural RVC inference. Those require a separately integrated conversion runtime and audio-routing layer. Do not describe a DSP recipe as a cloned or neural voice.
 
 ## Tests
 
